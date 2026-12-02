@@ -1,0 +1,5 @@
+{
+  "spec": "note lock timeout 1500",
+  "anchor": "lock timeout",
+  "draft": "Set lock timeout to 1500."
+}
